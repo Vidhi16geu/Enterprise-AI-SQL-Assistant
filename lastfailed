@@ -1,0 +1,4 @@
+{
+  "tests/test_analytics_branches_live.py::test_analytics_generate_validate_and_execute": true,
+  "tests/test_join_branches_live.py::test_join_branches_generate_validate_and_execute": true
+}

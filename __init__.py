@@ -1,1 +1,1 @@
-"""Database layer."""
+"""AI SQL Assistant backend application package."""
